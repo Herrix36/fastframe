@@ -1,0 +1,52 @@
+# CMake / Build
+/build/
+/build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+Makefile
+
+# Ninja
+.ninja_deps
+.ninja_log
+build.ninja
+.ninja_*
+
+# MSVC / VS artifacts
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.vc.db
+*.VC.db
+*.opendb
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.exp
+*.lib
+*.dll
+*.exe
+
+# Runtime output folders from your app
+Frames/
+Norden/
+Osten/
+Sueden/
+Westen/
+
+# OpenCV local build artifacts (if present)
+opencv/build/
+
+# vcpkg build artifacts (keep source/scripts, ignore heavy generated files)
+/vcpkg/buildtrees/
+/vcpkg/downloads/
+/vcpkg/packages/
+/vcpkg/installed/
+
+# OS / editor
+.DS_Store
+Thumbs.db
