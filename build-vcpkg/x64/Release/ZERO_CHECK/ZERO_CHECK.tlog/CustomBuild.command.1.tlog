@@ -1,0 +1,10 @@
+^C:\USERS\HENDR\DESKTOP\FASTFRAME\BUILD-VCPKG\CMAKEFILES\61C164759B5D4658937961DDBA77ECF6\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/hendr/Desktop/fastframe -BC:/Users/hendr/Desktop/fastframe/build-vcpkg --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/hendr/Desktop/fastframe/build-vcpkg/fastframe.slnx
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

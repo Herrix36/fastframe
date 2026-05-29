@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\hendr\Desktop\fastframe\build-vcpkg\CMakeFiles\61c164759b5d4658937961ddba77ecf6\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{8F678304-8E77-31EA-A22A-5A1D9A5645D0}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

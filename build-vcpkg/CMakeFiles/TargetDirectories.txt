@@ -1,0 +1,5 @@
+C:/Users/hendr/Desktop/fastframe/build-vcpkg/CMakeFiles/main.dir
+C:/Users/hendr/Desktop/fastframe/build-vcpkg/CMakeFiles/videoToFrames.dir
+C:/Users/hendr/Desktop/fastframe/build-vcpkg/CMakeFiles/splitFramesInNOSW.dir
+C:/Users/hendr/Desktop/fastframe/build-vcpkg/CMakeFiles/ALL_BUILD.dir
+C:/Users/hendr/Desktop/fastframe/build-vcpkg/CMakeFiles/ZERO_CHECK.dir

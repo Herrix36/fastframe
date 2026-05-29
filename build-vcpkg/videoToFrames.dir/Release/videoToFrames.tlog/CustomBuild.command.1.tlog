@@ -1,0 +1,10 @@
+^C:\USERS\HENDR\DESKTOP\FASTFRAME\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/hendr/Desktop/fastframe -BC:/Users/hendr/Desktop/fastframe/build-vcpkg --check-stamp-file C:/Users/hendr/Desktop/fastframe/build-vcpkg/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
