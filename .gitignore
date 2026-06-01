@@ -1,20 +1,32 @@
-# CMake / Build
+# -----------------------------
+# Strict C++ / CMake / Windows
+# -----------------------------
+
+# Build directories
 /build/
 /build-*/
-CMakeFiles/
+/out/
+/dist/
+/cmake-build-*/
+
+# CMake generated files
 CMakeCache.txt
+CMakeFiles/
 cmake_install.cmake
 install_manifest.txt
 compile_commands.json
-Makefile
+CTestTestfile.cmake
+Testing/
 
-# Ninja
+# Ninja / Make
 .ninja_deps
 .ninja_log
-build.ninja
 .ninja_*
+build.ninja
+Makefile
 
-# MSVC / VS artifacts
+# Visual Studio / MSVC
+.vs/
 *.sln
 *.vcxproj
 *.vcxproj.filters
@@ -31,22 +43,41 @@ build.ninja
 *.dll
 *.exe
 
+# Generic binaries / artifacts
+*.a
+*.so
+*.dylib
+*.o
+*.out
+*.tmp
+*.log
+
 # Runtime output folders from your app
-Frames/
-Norden/
-Osten/
-Sueden/
-Westen/
+/Frames/
+/Norden/
+/Osten/
+/Sueden/
+/Westen/
 
-# OpenCV local build artifacts (if present)
-opencv/build/
+# Local media / generated data
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.png
+*.jpg
+*.jpeg
 
-# vcpkg build artifacts (keep source/scripts, ignore heavy generated files)
-/vcpkg/buildtrees/
-/vcpkg/downloads/
-/vcpkg/packages/
-/vcpkg/installed/
+# OpenCV local build or vendored sources
+/opencv/
+/opencv/**
+
+# vcpkg: ignore everything (strict mode)
+/vcpkg/
+/vcpkg/**
 
 # OS / editor
 .DS_Store
 Thumbs.db
+*.swp
+*.swo
