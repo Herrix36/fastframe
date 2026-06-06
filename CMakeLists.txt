@@ -7,7 +7,7 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 add_executable(findDoubles ${CMAKE_SOURCE_DIR}/src/findDoubles.cpp)
 
 if(WIN32)
-    set(FFMPEG_FILE ${CMAKE_SOURCE_DIR}/ffmpeg.exe)
+    set(FFMPEG_FILE ${CMAKE_SOURCE_DIR}/src/ffmpeg.exe)
 else()
     set(FFMPEG_FILE ${CMAKE_SOURCE_DIR}/ffmpeg)
 endif()
